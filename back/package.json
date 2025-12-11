@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "ts-node-dev --env-file=.env --respawn src/index.ts",
+    "dev": "ts-node-dev --env-file=.env --respawn src/app.ts",
     "build": "tsc",
-    "start": "node --env-file=.env dist/index.js"
+    "start": "node --env-file=.env dist/app.js"
   },
   "keywords": [],
   "author": "",
